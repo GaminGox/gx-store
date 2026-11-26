@@ -563,7 +563,6 @@ document.addEventListener("DOMContentLoaded", async () => {
     if (expressCatalogModal) expressCatalogModal.style.display = 'none';
   };
 
-  // No abrir el modal si el usuario entró con un link directo a un producto
   const params = new URLSearchParams(window.location.search);
   const hasDeepLink = params.has("p") || params.has("id");
 
