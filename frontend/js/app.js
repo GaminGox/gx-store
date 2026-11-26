@@ -570,7 +570,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   if (expressCatalogModal && !hasDeepLink) {
     setTimeout(() => {
       expressCatalogModal.style.display = 'flex';
-    }, 2000);
+    }, 7000);
   }
 
   if (closeExpressModalBtn) {
